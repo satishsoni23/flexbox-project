@@ -10,15 +10,14 @@
 .container{
     width: 100%;
     height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     background:linear-gradient(90deg,rgb(8,8,67), rgb(5,1,18),rgb(8,8,67));
 }
 .parent{
     width: 80%;
     height: 90%;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
     background-color: #230845;
     color: #ffff;
     box-shadow: 5px 5px 20px black;
@@ -51,17 +50,7 @@ nav h1{
     color: #b2d1c3;
     position: relative;
 }
-nav h1::before{
-    content:'';
-    width:20px ;
-    height: 20px;
-    position: absolute;
-    top: 50%;
-    left: -40px;
-    transform:translateY(-50%);
-    background: linear-gradient(90deg rgb(28,9,114),rgb(214,214,255));
 
-}
 nav ul{
     display: flex;
 }
@@ -103,17 +92,16 @@ ul li #follow:hover{
         height: 85%;
     }
 
-.main_content .left_content{
+.left_content{
     width: 50%;
     height: 100%;
     padding: 40px 80px;
-}
-.left_content{
-    font-weight: 600;
+     font-weight: 600;
     font-size: 25px;
     text-transform: uppercase;
     margin-top: 40px;
 }
+
 .left_content h1{
         font-size: 55px;
         font-weight: 600;
@@ -161,9 +149,8 @@ ul li #follow:hover{
 
 }
 .para{
-    font-style: cursive;
-    color: yellow;
     
+    color: yellow; 
     
 }
 
